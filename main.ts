@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const message = `Dad just opened my door for the fourth time at 2 AM to "even out" the cake, and "HAPPY BIRTHDAY" is down to "HA."`;
+const message = `Dad, you just opened my door for the fourth time at 2 AM to sneak a slice of ham, and you only bribed the dog?`;
 
 function validateMessage(text: string): void {
   if (!text.trim()) {
